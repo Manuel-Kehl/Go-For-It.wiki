@@ -9,6 +9,10 @@ To build *Go For It!* you need to have the following software installed:
     libnotify
     gettext
 
+On Debian/Ubuntu you should be able to install everything you need with:
+
+    sudo apt-get install valac libgtk-3-dev libnotify-dev cmake 
+
 Use the following commands in the root of the project in this order to build *Go For It!*:
 
     mkdir build
