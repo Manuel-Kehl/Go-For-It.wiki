@@ -13,7 +13,7 @@ Use the following commands in the root of the project in this order to build *Go
 
     mkdir build
     cd build
-    cmake ..
+    cmake -DCMAKE_INSTALL_PREFIX=/usr .. # assuming you want to install everything in /usr
     make
     sudo make install
 
