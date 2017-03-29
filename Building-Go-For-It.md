@@ -51,7 +51,7 @@ mingw64/mingw-w64-x86_64-toolchain`)
         cmake -G"MSYS Makefiles" -DCMAKE_INSTALL_PREFIX=/mingw64 ..
         make
         make install
-* Download [notify-send](https://github.com/vaskovsky/notify-send) and place notify-send in <path to msys2 installation directory>\mingw64\bin
+* Download [notify-send](https://github.com/vaskovsky/notify-send) and place notify-send in `<path to msys2 installation directory>\mingw64\bin`
 * You should now be able to launch *Go For It!* from the mingw64 console
 
         go-for-it
